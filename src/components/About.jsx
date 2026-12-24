@@ -12,6 +12,7 @@ export default function About() {
           <span className="label">// why escodic</span>
           <h2>Built different, on purpose</h2>
           <p>Too many businesses settle for software that's clunky, slow, or almost right. We exist to change that.</p>
+          <p className="based">Based in Stockholm, Sweden, we work with clients all over the world.</p>
           <div className="why">
             {REASONS.map(([title, text]) => (
               <div key={title}>

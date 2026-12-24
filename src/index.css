@@ -108,6 +108,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 
 /* Why */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.based{margin-top:12px;color:var(--white);font-weight:500}
 .why{margin-top:30px;display:grid;gap:24px}
 .why div{padding-left:20px;border-left:2px solid var(--cyan)}
 .why h3{color:var(--white);font-size:1.1rem}
