@@ -2,33 +2,33 @@ const SITE = 'https://www.aliflaameem.org/';
 const TAGS = ['Prayer times', 'Hijri calendar', 'Tasbeeh', 'Lectures'];
 
 const APP_SCREENS = [
-  ['app-language.png', 'Choose language'],
-  ['app-home.png', 'Home'],
-  ['app-prayer.png', 'Prayer times'],
-  ['app-qibla.png', 'Qibla direction'],
-  ['app-calendar.png', 'Hijri calendar'],
+  ['app-language.webp', 'Choose language'],
+  ['app-home.webp', 'Home'],
+  ['app-prayer.webp', 'Prayer times'],
+  ['app-qibla.webp', 'Qibla direction'],
+  ['app-calendar.webp', 'Hijri calendar'],
 ];
 
 const SV_TAGS = ['Bite-sized lessons', 'Pronunciation', 'Real-life phrases', 'Works offline'];
 
 const SV_SCREENS = [
-  ['welcome.png', 'Welcome'],
-  ['home.png', 'Home'],
-  ['learn.png', 'Learning path'],
-  ['lesson.png', 'Lesson'],
-  ['word.png', 'New word'],
-  ['cafe.png', 'At the café'],
+  ['welcome.webp', 'Welcome'],
+  ['home.webp', 'Home'],
+  ['learn.webp', 'Learning path'],
+  ['lesson.webp', 'Lesson'],
+  ['word.webp', 'New word'],
+  ['cafe.webp', 'At the café'],
 ];
 
 const SL_TAGS = ['Settling-in checklist', 'Ask Sweden', 'Document help', 'Deadlines'];
 
 const SL_SCREENS = [
-  ['home.png', 'Home'],
-  ['checklist.png', 'Checklist'],
-  ['ask.png', 'Ask Sweden'],
-  ['documents.png', 'Documents'],
-  ['explore.png', 'Explore'],
-  ['nearby.png', 'Nearby help'],
+  ['home.webp', 'Home'],
+  ['checklist.webp', 'Checklist'],
+  ['ask.webp', 'Ask Sweden'],
+  ['documents.webp', 'Documents'],
+  ['explore.webp', 'Explore'],
+  ['nearby.webp', 'Nearby help'],
 ];
 
 export default function Products() {
@@ -50,7 +50,7 @@ export default function Products() {
           </div>
           <figure className="shot">
             <a href={SITE} target="_blank" rel="noopener">
-              <img src="screenshots/aliflaameem.png" alt="Aliflaameem home page" loading="lazy" />
+              <img src="screenshots/aliflaameem.webp" alt="Aliflaameem home page" loading="lazy" />
             </a>
           </figure>
           <a href={SITE} className="btn btn-p" target="_blank" rel="noopener">Visit Aliflaameem</a>
