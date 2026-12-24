@@ -6,7 +6,10 @@ export default function Footer() {
       <div className="wrap">
         <Logo />
         <code>// Escape Ordinary. Build Extraordinary.</code>
-        <span>© {new Date().getFullYear()} Escodic</span>
+        <span>
+          <a href="https://www.instagram.com/escodics/" target="_blank" rel="noopener" className="social">Instagram</a>
+          {' · '}© {new Date().getFullYear()} Escodic
+        </span>
       </div>
     </footer>
   );

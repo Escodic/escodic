@@ -14,11 +14,13 @@ export default function App() {
     <>
       <Nav />
       <Hero />
-      <Services />
-      <Products />
-      <Process />
-      <About />
-      <Contact />
+      <main>
+        <Services />
+        <Products />
+        <Process />
+        <About />
+        <Contact />
+      </main>
       <Footer />
     </>
   );

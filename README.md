@@ -17,7 +17,7 @@ npm run build
 
 The production files are written to `dist/`.
 
-## Product screenshot
+## Screenshots
 
 Screenshots live in `public/screenshots/` as WebP files (phone screens 600px wide). Convert new PNGs to WebP before adding them to keep the page fast.
 

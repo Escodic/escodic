@@ -26,11 +26,12 @@ export default function Hero() {
     <header className="hero">
       <div className="glow" />
       <div className="wrap">
-        <div className="biglogo">
-          <span className="key"><span>ESC</span></span>
-          <b>odic</b>
-        </div>
-        <div className="slogan">
+        <h1 className="biglogo">
+          <span className="key" aria-hidden="true"><span>ESC</span></span>
+          <b aria-hidden="true">odic</b>
+          <span className="sr-only">Escodic: custom software, web and mobile app development</span>
+        </h1>
+        <div className="slogan" aria-label="Escape Ordinary. Build Extraordinary.">
           <span>{typed}</span>
           <span className="cursor" />
         </div>
