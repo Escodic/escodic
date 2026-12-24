@@ -95,6 +95,9 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
   .phones{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
   .phones figure{flex:0 0 46%;scroll-snap-align:start}
 }
+.product + .product{margin-top:28px}
+.app-head h3{margin-bottom:0}
+.phones.six{grid-template-columns:repeat(6,1fr)}
 
 /* Process */
 .alt{background:var(--bg2)}

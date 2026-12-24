@@ -9,6 +9,28 @@ const APP_SCREENS = [
   ['app-calendar.png', 'Hijri calendar'],
 ];
 
+const SV_TAGS = ['Bite-sized lessons', 'Pronunciation', 'Real-life phrases', 'Works offline'];
+
+const SV_SCREENS = [
+  ['welcome.png', 'Welcome'],
+  ['home.png', 'Home'],
+  ['learn.png', 'Learning path'],
+  ['lesson.png', 'Lesson'],
+  ['word.png', 'New word'],
+  ['cafe.png', 'At the café'],
+];
+
+const SL_TAGS = ['Settling-in checklist', 'Ask Sweden', 'Document help', 'Deadlines'];
+
+const SL_SCREENS = [
+  ['home.png', 'Home'],
+  ['checklist.png', 'Checklist'],
+  ['ask.png', 'Ask Sweden'],
+  ['documents.png', 'Documents'],
+  ['explore.png', 'Explore'],
+  ['nearby.png', 'Nearby help'],
+];
+
 export default function Products() {
   return (
     <section id="products">
@@ -52,6 +74,56 @@ export default function Products() {
                 </figure>
               ))}
             </div>
+          </div>
+        </div>
+
+        <div className="product reveal">
+          <div className="app-head">
+            <h3>SvenskaVagen</h3>
+            <span className="soon">Coming soon</span>
+          </div>
+          <p>
+            A Swedish learning app that makes Swedish fun, one small step at a time. Lessons of about 5–10 minutes,
+            a clear learning path, pronunciation guides for every new word and phrases you will actually use in
+            Sweden. No account needed, and it works offline. Coming soon to Google Play.
+          </p>
+          <div className="tags">
+            {SV_TAGS.map((t) => <span key={t}>{t}</span>)}
+          </div>
+          <div className="phones six">
+            {SV_SCREENS.map(([img, caption]) => (
+              <figure key={img}>
+                <div className="phone">
+                  <img src={`screenshots/svenskavagen/${img}`} alt={`SvenskaVagen: ${caption}`} loading="lazy" />
+                </div>
+                <figcaption>{caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+
+        <div className="product reveal">
+          <div className="app-head">
+            <h3>SwedenLifeOS</h3>
+            <span className="soon">Coming soon</span>
+          </div>
+          <p>
+            Your guide to settling in Sweden. A personal checklist for your situation, plain-English help with Swedish
+            letters, answers about everyday life from official sources, deadline reminders and nearby help, in English
+            and Swedish. Coming soon to Google Play.
+          </p>
+          <div className="tags">
+            {SL_TAGS.map((t) => <span key={t}>{t}</span>)}
+          </div>
+          <div className="phones six">
+            {SL_SCREENS.map(([img, caption]) => (
+              <figure key={img}>
+                <div className="phone">
+                  <img src={`screenshots/swedenlifeos/${img}`} alt={`SwedenLifeOS: ${caption}`} loading="lazy" />
+                </div>
+                <figcaption>{caption}</figcaption>
+              </figure>
+            ))}
           </div>
         </div>
       </div>
