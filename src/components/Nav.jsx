@@ -2,11 +2,11 @@ import { useEffect, useState } from 'react';
 import Logo from './Logo.jsx';
 
 const LINKS = [
-  ['#services', 'Services'],
-  ['#products', 'Products'],
-  ['#process', 'Process'],
-  ['#about', 'About'],
-  ['#team', 'Team'],
+  ['/#services', 'Services'],
+  ['/#products', 'Products'],
+  ['/#process', 'Process'],
+  ['/#about', 'About'],
+  ['/#team', 'Team'],
 ];
 
 export default function Nav() {
@@ -30,7 +30,7 @@ export default function Nav() {
           {LINKS.map(([href, label]) => (
             <a key={href} href={href} onClick={close}>{label}</a>
           ))}
-          <a href="#contact" className="btn btn-p" onClick={close}>Start a project</a>
+          <a href="/#contact" className="btn btn-p" onClick={close}>Start a project</a>
         </div>
         <button className="menu" aria-label="Open menu" onClick={() => setOpen((o) => !o)}>☰</button>
       </div>

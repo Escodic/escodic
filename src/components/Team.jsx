@@ -2,7 +2,7 @@ const TEAM = [
   {
     name: 'Muneeb Ur Rehman',
     role: 'Software Engineer',
-    photo: 'team/muneeb.webp',
+    photo: '/team/muneeb.webp',
     linkedin: 'https://www.linkedin.com/in/muneeb-ur-rehman-736859236/',
   },
   {

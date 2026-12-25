@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { BOOKING_URL } from '../config.js';
 
 const PARTS = [
   { text: '// Escape Ordinary. ', className: '' },
@@ -40,7 +41,11 @@ export default function Hero() {
         </p>
         <div className="cta">
           <a href="#contact" className="btn btn-p">Start a project</a>
-          <a href="#services" className="btn btn-o">What we do</a>
+          {BOOKING_URL ? (
+            <a href={BOOKING_URL} className="btn btn-o" target="_blank" rel="noopener">Book a free call</a>
+          ) : (
+            <a href="#services" className="btn btn-o">What we do</a>
+          )}
         </div>
       </div>
     </header>

@@ -1,4 +1,6 @@
 import Logo from './Logo.jsx';
+import { InstagramIcon, LinkedInIcon } from './Icons.jsx';
+import { INSTAGRAM, LINKEDIN } from '../config.js';
 
 export default function Footer() {
   return (
@@ -6,12 +8,16 @@ export default function Footer() {
       <div className="wrap">
         <Logo />
         <code>// Escape Ordinary. Build Extraordinary.</code>
-        <span>
-          <a href="https://www.instagram.com/escodics/" target="_blank" rel="noopener" className="social">Instagram</a>
-          {' · '}
-          <a href="https://www.linkedin.com/company/escodic/" target="_blank" rel="noopener" className="social">LinkedIn</a>
-          {' · '}© {new Date().getFullYear()} Escodic
-        </span>
+        <div className="foot-right">
+          <a href={INSTAGRAM} target="_blank" rel="noopener" className="social" aria-label="Escodic on Instagram" title="Instagram">
+            <InstagramIcon />
+          </a>
+          <a href={LINKEDIN} target="_blank" rel="noopener" className="social" aria-label="Escodic on LinkedIn" title="LinkedIn">
+            <LinkedInIcon />
+          </a>
+          <a href="/privacy/" className="foot-link">Privacy</a>
+          <span>© {new Date().getFullYear()} Escodic</span>
+        </div>
       </div>
     </footer>
   );

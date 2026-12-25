@@ -4,9 +4,11 @@ import App from './App.jsx';
 import './index.css';
 
 const root = document.getElementById('root');
+// 404.html is served for unknown URLs, so render the page it was built for.
+const path = root.dataset.path || window.location.pathname;
 const app = (
   <StrictMode>
-    <App />
+    <App path={path} />
   </StrictMode>
 );
 

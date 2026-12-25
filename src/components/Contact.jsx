@@ -1,6 +1,5 @@
 import { useState } from 'react';
-
-const EMAIL = 'info@escodic.com';
+import { EMAIL, BOOKING_URL } from '../config.js';
 
 // Web3Forms access key (https://web3forms.com). It is safe to keep in the page:
 // it can only send messages to the inbox it was created for.
@@ -54,7 +53,12 @@ export default function Contact() {
         <span className="label">// let's talk</span>
         <h2>Have an idea? Let's build it.</h2>
         <p>Tell us about your project and we'll get back to you within 1–2 business days.</p>
-        <a href={`mailto:${EMAIL}`} className="btn btn-p">{EMAIL}</a>
+        <div className="cta">
+          <a href={`mailto:${EMAIL}`} className="btn btn-p">{EMAIL}</a>
+          {BOOKING_URL && (
+            <a href={BOOKING_URL} className="btn btn-o" target="_blank" rel="noopener">Book a free 30-min call</a>
+          )}
+        </div>
         <form onSubmit={onSubmit}>
           {/* Hidden from people; spam bots tick it and get rejected. */}
           <input type="checkbox" name="botcheck" className="hp" tabIndex={-1} autoComplete="off" />
@@ -64,6 +68,9 @@ export default function Contact() {
           <button className="btn btn-p" type="submit" disabled={status === 'sending'}>
             {status === 'sending' ? 'Sending…' : 'Send message'}
           </button>
+          <p className="privacy-note">
+            We only use your details to reply to you. See our <a href="/privacy/">privacy policy</a>.
+          </p>
           {status === 'sent' && (
             <p className="form-msg ok" role="status">Thanks! Your message has been sent. We'll get back to you soon.</p>
           )}
