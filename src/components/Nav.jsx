@@ -6,6 +6,7 @@ const LINKS = [
   ['#products', 'Products'],
   ['#process', 'Process'],
   ['#about', 'About'],
+  ['#team', 'Team'],
 ];
 
 export default function Nav() {
